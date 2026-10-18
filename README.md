@@ -19,7 +19,7 @@ https://justin1491.github.io/jms-privacy-policies/apps/chatgpt-theme-selector/
 - ChatPaste Privacy Policy URL: `https://justin1491.github.io/jms-privacy-policies/apps/chatpaste/`
 - Market Mosaic Privacy Policy URL: `https://justin1491.github.io/jms-privacy-policies/apps/marketmosaic/`
 - ChatGPT Theme Selector Privacy Policy URL: `https://justin1491.github.io/jms-privacy-policies/apps/chatgpt-theme-selector/`
-- Support email: `jmsappdevoplement@gmail.com`
+- Support email: `jmsappdevelopment@gmail.com`
 
 ## Add Another App
 
