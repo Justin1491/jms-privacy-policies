@@ -27,7 +27,9 @@ https://justin1491.github.io/jms-privacy-policies/apps/chatgpt-theme-selector/
 2. Add app-specific support notes to `support/index.html` if the app needs them.
 3. Update the shared navigation links in `index.html`, `support/index.html`, and each app privacy page.
 4. Update each page's `Related Pages` section so users can move between Support, each app, and the app directory.
-5. Update `index.html` so the new app pages are discoverable from the home page.
+5. Add the app icon, pitch, and support link to the Apps & Downloads section in `index.html`. Use an app-specific store URL when available. Otherwise show the pending label as plain text.
+
+The homepage AI blog section is the destination for the site-wide blog link. Add the public LinkedIn newsletter or post URL there when it launches.
 
 ## Before Publishing
 

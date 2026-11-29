@@ -3,71 +3,86 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>JMS App Support and Privacy</title>
-  <meta name="description" content="Support pages and privacy policies for apps published by JMS.">
+  <title>JMS App Development · Apps, downloads and support</title>
+  <meta name="description" content="Explore JMS apps, find downloads, get support, and review app privacy policies.">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="./" aria-label="JMS home">
-      <img src="assets/jms-mark.svg" alt="">
-      <span>JMS</span>
-    </a>
-    <nav class="nav" aria-label="Primary">
-      <a href="./">Apps</a>
-      <a href="support/">Support</a>
-      <a href="apps/chatpaste/">ChatPaste</a>
-      <a href="apps/marketmosaic/">Market Mosaic</a>
-      <a href="apps/chatgpt-theme-selector/">ChatGPT Theme Selector</a>
+  <header class="frame">
+    <a class="brand" href="./" aria-label="JMS App Development home"><strong>JMS</strong> App Development</a>
+    <nav aria-label="Main navigation">
+      <a href="./#downloads">Downloads</a>
+      <a href="./support/">Support</a>
+      <a href="./support/#privacy">Privacy</a>
+      <a href="./#ai-blog">AI blog</a>
     </nav>
   </header>
-
-  <main>
-    <section class="hero">
-      <div>
-        <h1>Support and privacy information for JMS apps.</h1>
-        <p>
-          This site collects public support information and privacy policies for
-          software published by JMS. Each page explains how an app works, what
-          stays local, and where to find help.
-        </p>
+  <main class="frame">
+    <section class="hero" aria-labelledby="headline">
+      <div class="hero-copy">
+        <h1 id="headline">Tools within reach.</h1>
+        <p>Explore our apps, find help, and see how each one handles your data.</p>
       </div>
-
-      <aside class="policy-panel" aria-labelledby="app-list-heading">
-        <h2 id="app-list-heading">Available App Pages</h2>
-        <ul class="policy-list">
-          <li>
-            <a href="support/">
-              <strong>JMS Support</strong>
-              <span>Help for JMS apps</span>
-            </a>
-          </li>
-          <li>
-            <a href="apps/chatpaste/">
-              <strong>ChatPaste</strong>
-              <span>Privacy policy and local clipboard details</span>
-            </a>
-          </li>
-          <li>
-            <a href="apps/marketmosaic/">
-              <strong>Market Mosaic</strong>
-              <span>Privacy policy and market data details</span>
-            </a>
-          </li>
-          <li>
-            <a href="apps/chatgpt-theme-selector/">
-              <strong>ChatGPT Theme Selector</strong>
-              <span>Privacy policy and local appearance settings</span>
-            </a>
-          </li>
-        </ul>
-      </aside>
+      <img class="shelf" src="assets/shelf.webp" width="2172" height="724" alt="A sunlit wooden shelf holding a paper clip, mosaic tiles, color swatches, and an orange sun rising over green hills.">
+    </section>
+    <section id="downloads" aria-labelledby="downloads-title">
+      <h2 id="downloads-title">Apps &amp; downloads</h2>
+      <div class="app-grid">
+      <article>
+        <div class="identity">
+          <img src="assets/chatpaste.png" width="60" height="60" alt="">
+          <div><span>macOS</span><h3>ChatPaste</h3></div>
+        </div>
+        <p>Turn copied text and Markdown into formatted content, ready to paste into Outlook.</p>
+        <div class="availability"><a class="download" href="https://apps.apple.com/us/app/chatpaste/id6784691776">Download on the Mac App Store</a></div>
+        <div class="links">
+          <a href="support/#chatpaste" aria-label="ChatPaste support">Support</a>
+          <a href="apps/chatpaste/" aria-label="ChatPaste privacy policy">Privacy policy</a>
+        </div>
+      </article>
+      <article>
+        <div class="identity">
+          <img src="assets/market-mosaic.png" width="60" height="60" alt="">
+          <div><span>iOS</span><h3>Market Mosaic</h3></div>
+        </div>
+        <p>Track your holdings and see how your portfolio changes from day to day.</p>
+        <div class="availability"><span class="pending">App Store link pending</span></div>
+        <div class="links">
+          <a href="support/#marketmosaic" aria-label="Market Mosaic support">Support</a>
+          <a href="apps/marketmosaic/" aria-label="Market Mosaic privacy policy">Privacy policy</a>
+        </div>
+      </article>
+      <article>
+        <div class="identity">
+          <img src="assets/theme-selector.png" width="60" height="60" alt="">
+          <div><span>Chromium extension</span><h3>ChatGPT Theme Selector</h3></div>
+        </div>
+        <p>Give ChatGPT a different look with custom colors, palettes, and three distinct themes.</p>
+        <div class="availability"><a class="download" href="https://chromewebstore.google.com/detail/chatgpt-theme-selector/fmeoimkjlcmnnonolfdlkcnckkigndia">Get on the Chrome Web Store</a></div>
+        <div class="links">
+          <a href="support/#chatgpt-theme-selector" aria-label="ChatGPT Theme Selector support">Support</a>
+          <a href="apps/chatgpt-theme-selector/" aria-label="ChatGPT Theme Selector privacy policy">Privacy policy</a>
+        </div>
+      </article>
+      <article>
+        <div class="identity">
+          <img src="assets/upday.png" width="60" height="60" alt="">
+          <div><span>iPhone and iPad</span><h3>UpDay</h3></div>
+        </div>
+        <p>See how the U.S. stock market is doing at a glance, with a daily move and a short perspective.</p>
+        <div class="availability"><span class="pending">App Store link pending</span></div>
+        <div class="links">
+          <a href="support/#upday" aria-label="UpDay support">Support</a>
+          <a href="mailto:jmsappdevelopment@gmail.com?subject=UpDay%20privacy" aria-label="Email a privacy question about UpDay">Privacy questions</a>
+        </div>
+      </article>
+      </div>
+    </section>
+    <section id="ai-blog" class="blog" aria-labelledby="blog-title">
+      <div><h2 id="blog-title">AI blog</h2><p>A LinkedIn newsletter and posts about AI.</p></div>
+      <span>Coming soon on LinkedIn</span>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <span>&copy; 2026 JMS. All rights reserved.</span>
-    <span>Public app support and privacy archive.</span>
-  </footer>
+  <footer class="frame"><span>© 2026 JMS App Development</span><a href="./support/#contact">Contact support</a></footer>
 </body>
 </html>
