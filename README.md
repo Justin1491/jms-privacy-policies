@@ -11,6 +11,7 @@ https://justin1491.github.io/jms-privacy-policies/support/
 https://justin1491.github.io/jms-privacy-policies/apps/chatpaste/
 https://justin1491.github.io/jms-privacy-policies/apps/marketmosaic/
 https://justin1491.github.io/jms-privacy-policies/apps/chatgpt-theme-selector/
+https://justin1491.github.io/jms-privacy-policies/apps/upday/
 ```
 
 ## App Store Metadata
@@ -19,6 +20,7 @@ https://justin1491.github.io/jms-privacy-policies/apps/chatgpt-theme-selector/
 - ChatPaste Privacy Policy URL: `https://justin1491.github.io/jms-privacy-policies/apps/chatpaste/`
 - Market Mosaic Privacy Policy URL: `https://justin1491.github.io/jms-privacy-policies/apps/marketmosaic/`
 - ChatGPT Theme Selector Privacy Policy URL: `https://justin1491.github.io/jms-privacy-policies/apps/chatgpt-theme-selector/`
+- UpDay Privacy Policy URL: `https://justin1491.github.io/jms-privacy-policies/apps/upday/`
 - Support email: `jmsappdevelopment@gmail.com`
 
 ## Add Another App
