@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ten directions for the JMS website</title>
+<style>
+* { box-sizing: border-box }
+:root { color-scheme: light; font: 100%/1.5 "Helvetica Neue", Arial, sans-serif; color: #20211f; background: #f8f7f3 }
+body { max-width: 1560px; margin: auto; padding: 0 clamp(16px,4vw,72px) 40px }
+header, .tools, footer, .controls { display: flex; gap: 16px; justify-content: space-between; align-items: center; flex-wrap: wrap }
+header { padding: 22px 0; border-bottom: 1px solid #b8b8ae }
+header strong { letter-spacing: -.06em; font-size: 1.4rem }
+header span, .num, footer { font: .79rem/1.5 ui-monospace, monospace }
+h1 { font: 500 clamp(2.8rem,7vw,7.2rem)/.98 Georgia, serif; letter-spacing: -.06em; margin: .65em 0 .15em }
+.intro { max-width: 65ch; margin: 0 0 2.2rem; font-size: 1.1rem }
+.grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 40px clamp(18px,2.6vw,46px) }
+a { color: inherit; text-underline-offset: .2em }
+.card { display: block; text-decoration: none }
+.card:hover h2 { text-decoration: underline; text-underline-offset: .16em }
+.card img { display: block; width: 100%; height: auto; aspect-ratio: 3/2; object-fit: contain; background: #eae9e0; border: 1px solid #cecec5 }
+.caption { display: flex; align-items: baseline; gap: 12px; margin-top: 12px }
+.num { color: #56574f }
+h2 { font-size: 1.3rem; margin: 0; letter-spacing: -.035em }
+p { margin: .3em 0 0 }
+.card p { color: #464740 }
+footer { margin-top: 46px; border-top: 1px solid #b8b8ae; padding-top: 20px }
+dialog { width: min(98vw, 1600px); max-height: 98dvh; margin: auto; border: 0; border-radius: 8px; padding: 12px; background: #f8f7f3; color: inherit }
+dialog::backdrop { background: #161711df }
+dialog img { width: 100%; height: auto; display: block; max-height: calc(95dvh - 76px); object-fit: contain; margin: auto; background: #eae9e0 }
+.tools { padding: 0 0 10px; gap: 6px }
+.controls { gap: 5px }
+button, .original { font: inherit; font-size: .88rem; padding: 7px 10px; border-radius: 4px; border: 1px solid #aaa99d; background: transparent; color: inherit; cursor: pointer }
+.original { text-decoration: none }
+button:hover,.original:hover { background: #e6e6dc }
+:focus-visible { outline: 3px solid #2258c5; outline-offset: 2px }
+@media(max-width:700px) { .grid { grid-template-columns: 1fr; gap: 28px } .tools { align-items: flex-start } header { padding: 14px 0 } }
+</style>
+</head>
+<body>
+<header><strong>JMS</strong><span>Website design review</span></header>
+<main>
+<h1>Ten directions.</h1>
+<p class="intro">Ten ways to introduce the apps and help people find answers. Open any mockup to look closer, then use the arrows to compare.</p>
+<div class="grid">
+<a class="card" href="images/01-type-specimen.webp">
+  <img src="images/01-type-specimen.webp" alt="Type Specimen homepage mockup" width="1536" height="1024">
+  <div class="caption"><span class="num">01</span><h2>Type Specimen</h2></div>
+  <p>Oversized type and a ruled index make it easy to scan all three apps in one pass.</p>
+</a>
+<a class="card" href="images/02-glass-studio.webp">
+  <img src="images/02-glass-studio.webp" alt="Glass Studio homepage mockup" width="1536" height="1024">
+  <div class="caption"><span class="num">02</span><h2>Glass Studio</h2></div>
+  <p>Illuminated glass objects give each app a visual identity above a compact directory.</p>
+</a>
+<a class="card" href="images/03-field-guide.webp">
+  <img src="images/03-field-guide.webp" alt="Field Guide homepage mockup" width="1536" height="1024" loading="lazy">
+  <div class="caption"><span class="num">03</span><h2>Field Guide</h2></div>
+  <p>Engraved illustrations and paper textures turn each app into an entry in a field manual.</p>
+</a>
+<a class="card" href="images/04-help-desk.webp">
+  <img src="images/04-help-desk.webp" alt="Help Desk homepage mockup" width="1536" height="1024" loading="lazy">
+  <div class="caption"><span class="num">04</span><h2>Help Desk</h2></div>
+  <p>A prominent app chooser gets visitors straight to help, with a one-line pitch beside each name.</p>
+</a>
+<a class="card" href="images/05-app-arcade.webp">
+  <img src="images/05-app-arcade.webp" alt="App Arcade homepage mockup" width="1536" height="1024" loading="lazy">
+  <div class="caption"><span class="num">05</span><h2>App Arcade</h2></div>
+  <p>Colorful printed packages give the three apps equal billing on a playful software shelf.</p>
+</a>
+<a class="card" href="images/06-workbench.webp">
+  <img src="images/06-workbench.webp" alt="Workbench homepage mockup" width="1536" height="1024" loading="lazy">
+  <div class="caption"><span class="num">06</span><h2>Workbench</h2></div>
+  <p>Blueprint illustrations explain each tool, with its platform and help links alongside.</p>
+</a>
+<a class="card" href="images/07-sunday-edition.webp">
+  <img src="images/07-sunday-edition.webp" alt="Sunday Edition homepage mockup" width="1536" height="1024" loading="lazy">
+  <div class="caption"><span class="num">07</span><h2>Sunday Edition</h2></div>
+  <p>ChatPaste gets the lead story. The other apps appear as shorter features in a newspaper layout.</p>
+</a>
+<a class="card" href="images/08-pocket-shelf.webp">
+  <img src="images/08-pocket-shelf.webp" alt="Pocket Shelf homepage mockup" width="1536" height="1024" loading="lazy">
+  <div class="caption"><span class="num">08</span><h2>Pocket Shelf</h2></div>
+  <p>A sculptural desk organizer introduces the apps as a family, with a practical directory below.</p>
+</a>
+<a class="card" href="images/09-theme-room.webp">
+  <img src="images/09-theme-room.webp" alt="Theme Room homepage mockup" width="1536" height="1024" loading="lazy">
+  <div class="caption"><span class="num">09</span><h2>Theme Room</h2></div>
+  <p>A gallery of patterns puts ChatGPT Theme Selector in the spotlight, with space for both companion apps.</p>
+</a>
+<a class="card" href="images/10-mosaic-house.webp">
+  <img src="images/10-mosaic-house.webp" alt="Mosaic House homepage mockup" width="1536" height="1024" loading="lazy">
+  <div class="caption"><span class="num">10</span><h2>Mosaic House</h2></div>
+  <p>A geometric lead feature promotes Market Mosaic and gives the other apps their own modules.</p>
+</a>
+</div>
+</main>
+<footer><span>JMS App Development</span><span>Desktop homepage concepts · Store links pending</span></footer>
+<dialog aria-labelledby="current-title">
+  <div class="tools">
+    <strong id="current-title" aria-live="polite"></strong>
+    <div class="controls">
+      <a class="original">Full-size image</a>
+      <button type="button" id="previous" aria-label="Previous concept">←</button>
+      <button type="button" id="next" aria-label="Next concept">→</button>
+      <button type="button" id="close">Close</button>
+    </div>
+  </div>
+  <img id="preview" alt="">
+</dialog>
+<script>
+const cards = Array.from(document.querySelectorAll(".card"));
+const viewer = document.querySelector("dialog");
+const preview = document.querySelector("#preview");
+let current = 0;
+function show(index) {
+  current = (index + cards.length) % cards.length;
+  const card = cards[current];
+  preview.src = card.href;
+  preview.alt = card.querySelector("p").textContent;
+  document.querySelector(".original").href = card.href;
+  document.querySelector("#current-title").textContent = card.querySelector(".num").textContent + " · " + card.querySelector("h2").textContent;
+}
+cards.forEach((card, index) => card.addEventListener("click", event => {
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || !viewer.showModal) return;
+  event.preventDefault();
+  show(index);
+  viewer.showModal();
+}));
+document.querySelector("#previous").onclick = () => show(current - 1);
+document.querySelector("#next").onclick = () => show(current + 1);
+document.querySelector("#close").onclick = () => viewer.close();
+viewer.addEventListener("keydown", event => {
+  if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+    event.preventDefault();
+    show(current + (event.key === "ArrowLeft" ? -1 : 1));
+  }
+});
+</script>
+</body>
+</html>
