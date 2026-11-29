@@ -1,0 +1,61 @@
+* { box-sizing: border-box }
+:root {
+  color-scheme: light;
+  font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  color: #14283a;
+  background: #fcfdfd;
+}
+body { margin: 0 }
+.frame { width: min(1440px, 92%); margin-inline: auto }
+header, nav, .brand, .identity, .links, footer { display: flex; align-items: center }
+header, footer { justify-content: space-between }
+header { min-height: 78px; position: relative; z-index: 1 }
+.brand { gap: .3em; font-size: 1.3rem; letter-spacing: -.055em; text-decoration: none }
+.brand strong { font-size: 1.16em; letter-spacing: -.07em }
+nav { gap: clamp(16px, 2.5vw, 42px); font-size: .94rem; font-weight: 550 }
+nav a, summary { text-decoration: none; cursor: pointer }
+nav > a, summary, footer a { display: inline-flex; align-items: center; min-height: 44px }
+summary { list-style: none }
+summary::-webkit-details-marker { display: none }
+details { position: relative }
+.policies { position: absolute; right: 0; top: 100%; width: max-content; padding: 6px 16px; background: white; border-radius: 12px; box-shadow: 0 8px 30px #18344c25 }
+.policies a { display: block; padding: 11px 0 }
+a { color: inherit; text-underline-offset: 4px }
+a:hover, summary:hover { color: #1b6284; text-decoration: underline }
+:focus-visible { outline: 3px solid #1c678e; outline-offset: 3px }
+.hero { position: relative; overflow: hidden; isolation: isolate; border-radius: 22px; background: #dcebf1 }
+.hero-copy { position: relative; padding: clamp(28px,3.2vw,54px) 4.8% 8px; z-index: 1 }
+h1, h2, p { margin: 0 }
+h1 { font-size: clamp(2.65rem,5.8vw,6.1rem); line-height: 1.04; font-weight: 650; letter-spacing: -.075em }
+.hero-copy p { margin-top: 9px; color: #324d60; font-size: clamp(1rem,1.23vw,1.18rem) }
+.shelf { display: block; width: 100%; height: auto; mask-image: linear-gradient(to bottom, transparent, black 19%) }
+#apps { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); padding: clamp(24px,2.8vw,44px) 0; scroll-margin: 12px }
+article { display: flex; flex-direction: column; padding-inline: clamp(16px,2.2vw,38px); border-left: 1px solid #d8e1e5 }
+article:first-child { padding-left: 0; border: 0 }
+article:last-child { padding-right: 0 }
+.identity { gap: 14px }
+.identity img { flex: none; width: clamp(46px,4.3vw,64px); height: auto; border-radius: 21% }
+.identity span { color: #536570; font-size: .79rem; font-weight: 550 }
+h2 { font-size: clamp(1.2rem,1.8vw,1.8rem); letter-spacing: -.045em; line-height: 1.12 }
+article p { margin: 16px 0 6px; color: #384c59; max-width: 38ch; line-height: 1.45 }
+.links { gap: 18px; margin-top: auto; flex-wrap: wrap }
+.links a { display: inline-flex; align-items: center; min-height: 44px; color: #235773; font-size: .93rem; font-weight: 550; text-decoration-color: #a2b9c4 }
+footer { border-top: 1px solid #d8e1e5; min-height: 62px; color: #536570; font-size: .8rem }
+@media(max-width:760px) {
+  .frame { width: calc(100% - 32px) }
+  header { min-height: 64px; gap: 12px; flex-wrap: wrap }
+  .brand { font-size: 1rem }
+  nav { gap: 12px; font-size: .83rem }
+  .hero { border-radius: 16px }
+  .hero-copy { padding: 26px 20px 6px }
+  h1 { font-size: clamp(2.15rem,8.6vw,4rem) }
+  .hero-copy p { max-width: 36ch; line-height: 1.4 }
+  .shelf { width: 120%; max-width: none; margin-left: -10% }
+  #apps { grid-template-columns: 1fr; padding: 2px 3px 0 }
+  article, article:first-child { padding: 20px 0 8px; border: 0 }
+  article + article { border-top: 1px solid #d8e1e5 }
+  .identity img { width: 48px }
+  h2 { font-size: 1.35rem }
+  article p { margin: 10px 0 0; max-width: 45ch }
+  footer { gap: 8px; flex-wrap: wrap }
+}
