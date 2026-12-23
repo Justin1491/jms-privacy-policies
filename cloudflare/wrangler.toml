@@ -1,0 +1,9 @@
+name = "jmsapps-site"
+main = "site.mjs"
+compatibility_date = "2026-11-01"
+workers_dev = false
+preview_urls = false
+routes = [
+  { pattern = "jmsapps.com", custom_domain = true },
+  { pattern = "www.jmsapps.com", custom_domain = true }
+]
