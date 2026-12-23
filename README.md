@@ -4,23 +4,23 @@ This folder is a static GitHub Pages-ready site for JMS app support information 
 
 ## Current URLs
 
-When published at `https://justin1491.github.io/jms-privacy-policies/`, the current public pages are:
+GitHub Pages serves the site at `https://jmsapps.com/`. Keep the root `CNAME` file in the publishing branch.
 
 ```text
-https://justin1491.github.io/jms-privacy-policies/support/
-https://justin1491.github.io/jms-privacy-policies/apps/chatpaste/
-https://justin1491.github.io/jms-privacy-policies/apps/marketmosaic/
-https://justin1491.github.io/jms-privacy-policies/apps/chatgpt-theme-selector/
-https://justin1491.github.io/jms-privacy-policies/apps/upday/
+https://jmsapps.com/support/
+https://jmsapps.com/apps/chatpaste/
+https://jmsapps.com/apps/marketmosaic/
+https://jmsapps.com/apps/chatgpt-theme-selector/
+https://jmsapps.com/apps/upday/
 ```
 
 ## App Store Metadata
 
-- Generic JMS Support URL: `https://justin1491.github.io/jms-privacy-policies/support/`
-- ChatPaste Privacy Policy URL: `https://justin1491.github.io/jms-privacy-policies/apps/chatpaste/`
-- Market Mosaic Privacy Policy URL: `https://justin1491.github.io/jms-privacy-policies/apps/marketmosaic/`
-- ChatGPT Theme Selector Privacy Policy URL: `https://justin1491.github.io/jms-privacy-policies/apps/chatgpt-theme-selector/`
-- UpDay Privacy Policy URL: `https://justin1491.github.io/jms-privacy-policies/apps/upday/`
+- Generic JMS Support URL: `https://jmsapps.com/support/`
+- ChatPaste Privacy Policy URL: `https://jmsapps.com/apps/chatpaste/`
+- Market Mosaic Privacy Policy URL: `https://jmsapps.com/apps/marketmosaic/`
+- ChatGPT Theme Selector Privacy Policy URL: `https://jmsapps.com/apps/chatgpt-theme-selector/`
+- UpDay Privacy Policy URL: `https://jmsapps.com/apps/upday/`
 - Support email: `jmsappdevelopment@gmail.com`
 
 ## Add Another App
